@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client Reviews — RA Development</title>
+  <meta name="description" content="See what our clients say about working with RA Development. Real reviews from real businesses we've helped grow." />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <style>
+    .overall-rating {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+      padding: 52px 40px;
+      background: linear-gradient(135deg, rgba(124,58,237,.1), rgba(59,130,246,.07));
+      border: 1px solid rgba(124,58,237,.2);
+      border-radius: var(--radius-xl);
+      margin-bottom: 64px;
+    }
+    .rating-big {
+      text-align: center;
+    }
+    .rating-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 5rem;
+      font-weight: 900;
+      background: var(--gradient-primary);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+    }
+    .rating-stars-big { font-size: 1.8rem; letter-spacing: 4px; color: #fbbf24; margin: 4px 0; }
+    .rating-count { font-size: .9rem; color: var(--text-muted); }
+    .rating-breakdown { flex: 1; min-width: 220px; max-width: 340px; }
+    .rating-bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: .82rem;
+      color: var(--text-secondary);
+    }
+    .rating-bar-row span:first-child { width: 35px; text-align: right; flex-shrink: 0; }
+    .rating-bar-track { flex: 1; height: 6px; background: rgba(255,255,255,.07); border-radius: 99px; overflow: hidden; }
+    .rating-bar-fill { height: 100%; border-radius: 99px; background: var(--gradient-primary); }
+    .rating-bar-row span:last-child { width: 24px; flex-shrink: 0; }
+    .reviews-masonry {
+      columns: 3;
+      column-gap: 24px;
+      gap: 24px;
+    }
+    .reviews-masonry .review-card {
+      break-inside: avoid;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 900px) { .reviews-masonry { columns: 2; } }
+    @media (max-width: 560px) { .reviews-masonry { columns: 1; } }
+    .verified-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: .7rem;
+      font-weight: 600;
+      color: #4ade80;
+      background: rgba(34,197,94,.1);
+      border: 1px solid rgba(34,197,94,.2);
+      border-radius: 99px;
+      padding: 2px 8px;
+      margin-left: auto;
+    }
+    .reviewer-row {
+      display: flex;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-brand">
+    <div class="logo-icon">RA</div>
+    RA Development
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <span class="section-tag">Customer Reviews</span>
+    <h1>Don't Take Our Word <span class="gradient-text">For It</span></h1>
+    <p>Our clients' success stories speak louder than any marketing copy. Here's what real business owners say about working with RA Development.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px;">
+  <div class="section-inner">
+
+    <!-- OVERALL RATING -->
+    <div class="overall-rating fade-in">
+      <div class="rating-big">
+        <div class="rating-number">4.9</div>
+        <div class="rating-stars-big">★★★★★</div>
+        <div class="rating-count">Based on 38 Reviews</div>
+      </div>
+      <div class="rating-breakdown">
+        <div class="rating-bar-row"><span>5 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:90%;"></div></div><span>34</span></div>
+        <div class="rating-bar-row"><span>4 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:8%;"></div></div><span>3</span></div>
+        <div class="rating-bar-row"><span>3 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:2%;"></div></div><span>1</span></div>
+        <div class="rating-bar-row"><span>2 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%;"></div></div><span>0</span></div>
+        <div class="rating-bar-row"><span>1 ★</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0%;"></div></div><span>0</span></div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:3rem;margin-bottom:8px;">🏆</div>
+        <div style="font-weight:700;font-size:1rem;margin-bottom:4px;">Top Rated Agency</div>
+        <div style="font-size:.82rem;color:var(--text-muted);">98% Client Satisfaction Rate</div>
+      </div>
+    </div>
+
+    <!-- REVIEWS MASONRY -->
+    <div class="reviews-masonry">
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">RA Development completely transformed our online presence. The website they built is stunning — our enquiries jumped 60% in the first month alone. The process was smooth and they genuinely cared about results.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">AK</div>
+            <div>
+              <div class="reviewer-name">Arjun Kapoor</div>
+              <div class="reviewer-role">CEO, NestBuild Realty</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The automation system they built saves our team 20+ hours every single week. No more manual spreadsheets, no more missed follow-ups. It's like having a tireless employee who never makes mistakes. Worth every rupee.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">SR</div>
+            <div>
+              <div class="reviewer-name">Sneha Rao</div>
+              <div class="reviewer-role">Operations Head, CleanMart</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Professional, fast, and they actually listened. The dashboard gives us real-time visibility into our entire business. I check it every morning before anything else. Highly recommend RA Development to any growing company.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">MN</div>
+            <div>
+              <div class="reviewer-name">Mohammed Nasir</div>
+              <div class="reviewer-role">Founder, TrackPulse Analytics</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">We had a tight deadline and RA Development delivered ahead of schedule without compromising quality. The e-commerce store they built has been running flawlessly for 8 months. Customer service is also top-tier.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">PJ</div>
+            <div>
+              <div class="reviewer-name">Priya Joshi</div>
+              <div class="reviewer-role">Owner, StrideLine Footwear</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">I had a complex idea for a property portal and wasn't sure it was technically possible within my budget. RA Development not only made it work, they added features I hadn't even thought of. Truly exceptional team.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">VT</div>
+            <div>
+              <div class="reviewer-name">Vikram Thakur</div>
+              <div class="reviewer-role">MD, VT Properties Group</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Our restaurant's online reservations increased 3x after they rebuilt our website. Mobile booking works perfectly and the Google reviews integration is a great touch. Guests love how modern it feels.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">KM</div>
+            <div>
+              <div class="reviewer-name">Kavitha Menon</div>
+              <div class="reviewer-role">Director, Rasa Restaurant Group</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The lead automation they built changed our business. We now capture, qualify, and follow up with leads automatically. Our sales team focuses only on hot leads and revenue has gone up significantly. Love working with RA!</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">RS</div>
+            <div>
+              <div class="reviewer-name">Rahul Sharma</div>
+              <div class="reviewer-role">Co-Founder, LeadNinja</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">I compared four agencies before choosing RA Development. Glad I did. The quality of their work, the speed of communication, and the attention to detail set them apart. Our new website is something we're genuinely proud of.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">DK</div>
+            <div>
+              <div class="reviewer-name">Deepa Krishnan</div>
+              <div class="reviewer-role">CEO, OrganicRoots</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">Great work overall — the CRM they built exceeded our expectations. There was a small delay mid-project but they were transparent about it and made up for it. Final result was excellent and the team was a pleasure to work with.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">AB</div>
+            <div>
+              <div class="reviewer-name">Amit Bose</div>
+              <div class="reviewer-role">Head of Sales, PrimeMed Pharma</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">RA Development built our Ayurveda brand website from scratch. They understood our aesthetic vision perfectly — earthy, premium, and trustworthy. Hundreds of customers have complimented the site design.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">NP</div>
+            <div>
+              <div class="reviewer-name">Nandini Patel</div>
+              <div class="reviewer-role">Founder, GreenLeaf Naturals</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best investment we made this year. Within 2 months of launching our new site, our organic traffic doubled. Their SEO knowledge combined with their design skills is a rare combination. Absolutely recommend.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">SK</div>
+            <div>
+              <div class="reviewer-name">Suresh Kumar</div>
+              <div class="reviewer-role">Director, BrightPath EdTech</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">From first call to final delivery, working with RA Development was seamless. They kept us updated throughout, handled revision requests quickly, and the end product blew us away. Will definitely work with them again.</p>
+        <div class="reviewer-row">
+          <div class="reviewer">
+            <div class="reviewer-avatar">FH</div>
+            <div>
+              <div class="reviewer-name">Farhan Hussain</div>
+              <div class="reviewer-role">CEO, FitZone Gyms</div>
+            </div>
+          </div>
+          <div class="verified-badge">✓ Verified</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="padding-top:20px;">
+  <div class="section-inner">
+    <div style="background:linear-gradient(135deg,rgba(124,58,237,.12),rgba(59,130,246,.08));border:1px solid rgba(124,58,237,.22);border-radius:24px;padding:60px 40px;text-align:center;">
+      <h2 class="section-title">Ready to Write Your <span class="gradient-text">Success Story?</span></h2>
+      <p style="color:var(--text-secondary);max-width:480px;margin:0 auto 32px;">Join 38+ businesses that trusted RA Development to build and grow their digital presence. Your free consultation is one click away.</p>
+      <a href="contact.html" class="btn-primary">Get Your Free Consultation →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-brand" style="margin-bottom:0;"><div class="logo-icon">RA</div>RA Development</div>
+      <p>Building the digital future — one project at a time.</p>
+      <div class="social-links"><a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 1.9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg></a></div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><a href="services.html">Website Development</a><a href="services.html">Business Automation</a><a href="services.html">E-Commerce</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Contact</h4><a href="mailto:hello@radevelopment.com">hello@radevelopment.com</a><a href="tel:+919999999999">+91 99999 99999</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 RA Development. All rights reserved.</p>
+    <p>Crafted with ❤️ for ambitious businesses.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

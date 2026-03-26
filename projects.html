@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — RA Development</title>
+  <meta name="description" content="Browse RA Development's portfolio of web development and automation projects." />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <style>
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border-radius: 99px;
+      font-size: .83rem;
+      font-weight: 600;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: var(--transition-fast);
+      font-family: inherit;
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: rgba(124,58,237,.15);
+      border-color: rgba(124,58,237,.4);
+      color: #c4b5fd;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    @media (max-width: 900px) { .projects-grid { grid-template-columns: repeat(2,1fr); } }
+    @media (max-width: 560px) { .projects-grid { grid-template-columns: 1fr; } }
+    .progress-bar-wrap {
+      background: rgba(255,255,255,.05);
+      border-radius: 99px;
+      height: 4px;
+      margin-top: 10px;
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      border-radius: 99px;
+      background: var(--gradient-primary);
+    }
+    .progress-label { font-size:.72rem; color:var(--text-muted); margin-top:4px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-brand">
+    <div class="logo-icon">RA</div>
+    RA Development
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <span class="section-tag">Portfolio</span>
+    <h1>Projects We're Proud <span class="gradient-text">To Show Off</span></h1>
+    <p>A curated look at the websites, applications, and automation systems we've built — and are currently building — for our clients.</p>
+  </div>
+</section>
+
+<!-- PROJECT STATS -->
+<section class="section" style="padding:40px 5%;">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;">
+      <div class="card fade-in" style="padding:24px;">
+        <div class="stat-number"><span class="counter" data-target="40" data-suffix="+">0+</span></div>
+        <div class="stat-label" style="margin-top:8px;">Total Projects</div>
+      </div>
+      <div class="card fade-in" style="padding:24px;">
+        <div class="stat-number"><span class="counter" data-target="6" data-suffix="">0</span></div>
+        <div class="stat-label" style="margin-top:8px;">Active Now</div>
+      </div>
+      <div class="card fade-in" style="padding:24px;">
+        <div class="stat-number"><span class="counter" data-target="12" data-suffix="">0</span></div>
+        <div class="stat-label" style="margin-top:8px;">Industries Served</div>
+      </div>
+      <div class="card fade-in" style="padding:24px;">
+        <div class="stat-number"><span class="counter" data-target="100" data-suffix="%">0%</span></div>
+        <div class="stat-label" style="margin-top:8px;">On-Time Delivery</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURRENTLY BUILDING -->
+<section class="section" style="padding-top:20px;">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-tag">In Progress</span>
+      <h2 class="section-title">Currently <span class="gradient-text">Building</span></h2>
+      <p class="section-subtitle">These projects are actively under development right now.</p>
+    </div>
+
+    <!-- Filter bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProjects('web', this)">Web Dev</button>
+      <button class="filter-btn" onclick="filterProjects('automation', this)">Automation</button>
+      <button class="filter-btn" onclick="filterProjects('ecommerce', this)">E-Commerce</button>
+      <button class="filter-btn" onclick="filterProjects('dashboard', this)">Dashboards</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <!-- WIP 1 -->
+      <div class="project-card fade-in" data-type="dashboard">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-wip">⚡ In Progress</span>
+        <div class="project-info">
+          <h3>AutoFlow CRM Dashboard</h3>
+          <p>A bespoke CRM with automated lead scoring, email drip sequences, and visual sales pipeline for a marketing agency.</p>
+          <div style="margin-bottom:14px;">
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:72%;"></div></div>
+            <span class="progress-label">72% Complete</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WIP 2 -->
+      <div class="project-card fade-in" data-type="web">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1560518883-ce09059eeefa?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-wip">⚡ In Progress</span>
+        <div class="project-info">
+          <h3>RealtySync Property Portal</h3>
+          <p>Property listing platform with automated WhatsApp alerts, map integration, virtual tours, and an admin management portal.</p>
+          <div style="margin-bottom:14px;">
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:55%;"></div></div>
+            <span class="progress-label">55% Complete</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Vue.js</span><span class="tag">Python</span><span class="tag">Google Maps</span><span class="tag">Twilio</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- WIP 3 -->
+      <div class="project-card fade-in" data-type="automation">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-wip">⚡ In Progress</span>
+        <div class="project-info">
+          <h3>InventoryBot Automation</h3>
+          <p>Full inventory automation for a retail chain — auto-reorder triggers, supplier email dispatch, and weekly PDF reports.</p>
+          <div style="margin-bottom:14px;">
+            <div class="progress-bar-wrap"><div class="progress-bar" style="width:40%;"></div></div>
+            <span class="progress-label">40% Complete</span>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">SendGrid</span><span class="tag">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE 1 -->
+      <div class="project-card fade-in" data-type="ecommerce">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-active">● Live</span>
+        <div class="project-info">
+          <h3>ShopEase E-Commerce</h3>
+          <p>A full-stack e-commerce platform with real-time inventory, Stripe payments, AI-powered product recommendations, and customer loyalty points.</p>
+          <div class="project-tags">
+            <span class="tag">Next.js</span><span class="tag">Stripe</span><span class="tag">MongoDB</span><span class="tag">Vercel</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE 2 -->
+      <div class="project-card fade-in" data-type="web">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-active">● Live</span>
+        <div class="project-info">
+          <h3>Rasa Restaurant Website</h3>
+          <p>A premium multi-page restaurant website with online table booking, menu showcase, and Google reviews integration.</p>
+          <div class="project-tags">
+            <span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">Google APIs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE 3 -->
+      <div class="project-card fade-in" data-type="automation">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-active">● Live</span>
+        <div class="project-info">
+          <h3>LeadNinja Marketing Bot</h3>
+          <p>Automated lead capture, WhatsApp follow-up sequences, and Sheets sync for a real estate marketing agency.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span><span class="tag">WhatsApp API</span><span class="tag">Google Sheets</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETED 1 -->
+      <div class="project-card fade-in" data-type="web">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1545243424-0ce743321e11?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-completed">✔ Completed</span>
+        <div class="project-info">
+          <h3>GreenLeaf Ayurveda Site</h3>
+          <p>Complete brand website for an Ayurveda company with product showcase, blog, and e-commerce redirect integrations.</p>
+          <div class="project-tags">
+            <span class="tag">HTML/CSS/JS</span><span class="tag">WordPress CMS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETED 2 -->
+      <div class="project-card fade-in" data-type="dashboard">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-completed">✔ Completed</span>
+        <div class="project-info">
+          <h3>TrackPulse Analytics Dashboard</h3>
+          <p>Real-time analytics dashboard pulling from multiple data sources with custom chart widgets and PDF export.</p>
+          <div class="project-tags">
+            <span class="tag">React</span><span class="tag">Chart.js</span><span class="tag">Firebase</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETED 3 -->
+      <div class="project-card fade-in" data-type="ecommerce">
+        <img class="project-thumb" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" />
+        <span class="project-status-badge badge-completed">✔ Completed</span>
+        <div class="project-info">
+          <h3>StrideLine Footwear Store</h3>
+          <p>Fully custom footwear e-commerce with size configurator, Razorpay integration, order tracking, and retailer dashboard.</p>
+          <div class="project-tags">
+            <span class="tag">Next.js</span><span class="tag">Razorpay</span><span class="tag">Prisma</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="section-inner" style="text-align:center;">
+    <h2 class="section-title">Want to Be Our Next <span class="gradient-text">Success Story?</span></h2>
+    <p style="color:var(--text-secondary);max-width:480px;margin:0 auto 36px;">Let's build something remarkable together. Reach out and we'll get back to you within 24 hours.</p>
+    <a href="contact.html" class="btn-primary">Start Your Project →</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-brand" style="margin-bottom:0;"><div class="logo-icon">RA</div>RA Development</div>
+      <p>Building the digital future — one project at a time.</p>
+      <div class="social-links">
+        <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 1.9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Services</h4><a href="services.html">Website Development</a><a href="services.html">Business Automation</a><a href="services.html">E-Commerce</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Contact</h4><a href="mailto:hello@radevelopment.com">hello@radevelopment.com</a><a href="tel:+919999999999">+91 99999 99999</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 RA Development. All rights reserved.</p>
+    <p>Crafted with ❤️ for ambitious businesses.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+function filterProjects(type, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#projectsGrid .project-card').forEach(card => {
+    if (type === 'all' || card.dataset.type === type) {
+      card.style.display = '';
+      card.style.opacity = '1';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>

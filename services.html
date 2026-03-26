@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — RA Development</title>
+  <meta name="description" content="Explore RA Development's full range of services: web development, automation, e-commerce, dashboards, API integrations and SEO." />
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <style>
+    .service-detail-card {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 56px;
+      align-items: center;
+      padding: 60px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .service-detail-card:last-child { border-bottom: none; }
+    .service-detail-card.reverse { direction: rtl; }
+    .service-detail-card.reverse > * { direction: ltr; }
+    .service-visual {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      position: relative;
+    }
+    .service-visual::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--gradient-glow);
+    }
+    .service-text h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.9rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+    .service-text p {
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+    .feature-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+    .feature-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .9rem;
+      color: var(--text-secondary);
+    }
+    .feature-item::before {
+      content: '✓';
+      width: 20px; height: 20px;
+      background: rgba(124,58,237,.2);
+      border: 1px solid rgba(124,58,237,.4);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: .7rem;
+      color: #a78bfa;
+      flex-shrink: 0;
+    }
+    @media (max-width: 900px) {
+      .service-detail-card { grid-template-columns: 1fr; direction: ltr; }
+      .service-detail-card.reverse { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-brand">
+    <div class="logo-icon">RA</div>
+    RA Development
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-content">
+    <span class="section-tag">Our Services</span>
+    <h1>We Build Digital <span class="gradient-text">Experiences</span> That Matter</h1>
+    <p>From your first website to complex automation ecosystems — RA Development has the expertise to deliver results that move the needle for your business.</p>
+  </div>
+</section>
+
+<!-- TECH STACK ROW -->
+<section class="section" style="padding-top:0;">
+  <div class="section-inner">
+    <p style="font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--text-muted);text-align:center;margin-bottom:20px;">Technologies We Work With</p>
+    <div class="tech-row" style="justify-content:center;">
+      <span class="tech-pill">⚛️ React</span>
+      <span class="tech-pill">🔺 Next.js</span>
+      <span class="tech-pill">💚 Vue.js</span>
+      <span class="tech-pill">🟨 JavaScript</span>
+      <span class="tech-pill">🐍 Python</span>
+      <span class="tech-pill">🟢 Node.js</span>
+      <span class="tech-pill">🐘 PostgreSQL</span>
+      <span class="tech-pill">🍃 MongoDB</span>
+      <span class="tech-pill">🔥 Firebase</span>
+      <span class="tech-pill">☁️ AWS</span>
+      <span class="tech-pill">🐳 Docker</span>
+      <span class="tech-pill">⚡ Vite</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE DETAILS -->
+<section class="section" style="padding-top:20px;">
+  <div class="section-inner">
+
+    <!-- 1. Website Dev -->
+    <div class="service-detail-card fade-in">
+      <div class="service-text">
+        <div class="price-badge">Most Popular</div>
+        <h3>🌐 Website Development</h3>
+        <p>Your website is your digital storefront — it needs to impress instantly and convert visitors into customers. We design and develop custom websites that are fast, accessible, and built to rank on Google.</p>
+        <div class="feature-list">
+          <div class="feature-item">Custom responsive design (no templates)</div>
+          <div class="feature-item">Core Web Vitals optimised (95+ Lighthouse score)</div>
+          <div class="feature-item">CMS integration (admin panel to update content)</div>
+          <div class="feature-item">Contact forms, maps & social integrations</div>
+          <div class="feature-item">SSL secured & production deployment included</div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get a Quote →</a>
+      </div>
+      <div class="service-visual" style="background:linear-gradient(135deg,#0f1117,#1e1b4b);">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.6;" />
+        <div style="position:absolute;bottom:20px;left:20px;right:20px;background:rgba(0,0,0,.5);border-radius:10px;padding:12px;backdrop-filter:blur(10px);z-index:5;">
+          <div style="display:flex;gap:6px;margin-bottom:8px;"><div style="width:8px;height:8px;border-radius:50%;background:#ef4444;"></div><div style="width:8px;height:8px;border-radius:50%;background:#f59e0b;"></div><div style="width:8px;height:8px;border-radius:50%;background:#22c55e;"></div></div>
+          <div style="height:4px;border-radius:2px;background:rgba(124,58,237,.4);margin-bottom:4px;width:80%;"></div>
+          <div style="height:4px;border-radius:2px;background:rgba(255,255,255,.1);margin-bottom:4px;width:60%;"></div>
+          <div style="height:4px;border-radius:2px;background:rgba(255,255,255,.1);width:70%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Automation -->
+    <div class="service-detail-card reverse fade-in">
+      <div class="service-text">
+        <div class="price-badge">High ROI</div>
+        <h3>⚙️ Business Automation</h3>
+        <p>Stop spending time on tasks a computer can handle. We build automation systems that connect your tools, trigger actions automatically, and free your team to focus on real work.</p>
+        <div class="feature-list">
+          <div class="feature-item">Workflow automation (Zapier-style but custom)</div>
+          <div class="feature-item">Automated reporting & email campaigns</div>
+          <div class="feature-item">WhatsApp / SMS notification pipelines</div>
+          <div class="feature-item">Lead capture & CRM auto-sync</div>
+          <div class="feature-item">Scheduled data processing & file handling</div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get a Quote →</a>
+      </div>
+      <div class="service-visual" style="background:linear-gradient(135deg,#0c1a0c,#0f290f);"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" /></div>
+    </div>
+
+    <!-- 3. E-Commerce -->
+    <div class="service-detail-card fade-in">
+      <div class="service-text">
+        <h3>🛒 E-Commerce Solutions</h3>
+        <p>We build conversion-optimised online stores from scratch — not cookie-cutter Shopify themes. Your store will feel as premium as your products and be engineered to maximise sales.</p>
+        <div class="feature-list">
+          <div class="feature-item">Custom product catalog & cart</div>
+          <div class="feature-item">Stripe, Razorpay & UPI payment integrations</div>
+          <div class="feature-item">Inventory management system</div>
+          <div class="feature-item">Order tracking & automated invoices</div>
+          <div class="feature-item">Mobile-first, performance-optimised</div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get a Quote →</a>
+      </div>
+      <div class="service-visual" style="background:linear-gradient(135deg,#1a0a0e,#3b0d1e);"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" /></div>
+    </div>
+
+    <!-- 4. Dashboards -->
+    <div class="service-detail-card reverse fade-in">
+      <div class="service-text">
+        <h3>📊 Custom Dashboards</h3>
+        <p>Data is power — but only when it's visible and understandable. We build interactive dashboards that pull from your data sources and display real-time insights in beautiful charts and tables.</p>
+        <div class="feature-list">
+          <div class="feature-item">Real-time data visualisation</div>
+          <div class="feature-item">Multi-source data aggregation (APIs, sheets, DBs)</div>
+          <div class="feature-item">Role-based access & user management</div>
+          <div class="feature-item">Export to PDF / Excel</div>
+          <div class="feature-item">Mobile responsive — works on any device</div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get a Quote →</a>
+      </div>
+      <div class="service-visual" style="background:linear-gradient(135deg,#0a0f1a,#0d1f3c);"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" /></div>
+    </div>
+
+    <!-- 5. API -->
+    <div class="service-detail-card fade-in">
+      <div class="service-text">
+        <h3>🔗 API & Integrations</h3>
+        <p>Is your tech stack a mess of disconnected tools? We build the bridges. Whether it's connecting your CRM to your store, or calling third-party APIs, we make your systems talk to each other.</p>
+        <div class="feature-list">
+          <div class="feature-item">REST & GraphQL API development</div>
+          <div class="feature-item">Third-party integrations (Stripe, Twilio, SendGrid…)</div>
+          <div class="feature-item">Webhook setup & management</div>
+          <div class="feature-item">Authentication & security best practices</div>
+          <div class="feature-item">Detailed API documentation included</div>
+        </div>
+        <a href="contact.html" class="btn-primary" style="display:inline-flex;">Get a Quote →</a>
+      </div>
+      <div class="service-visual" style="background:linear-gradient(135deg,#0e0a1a,#1c0f3a);"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" /></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" style="background:linear-gradient(180deg,transparent,rgba(124,58,237,.04),transparent);">
+  <div class="section-inner">
+    <div class="section-header text-center">
+      <span class="section-tag">Why Choose Us</span>
+      <h2 class="section-title">The RA Development <span class="gradient-text">Difference</span></h2>
+    </div>
+    <div class="grid-4">
+      <div class="card fade-in" style="text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;padding:0;overflow:hidden;"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" style="width:100%;height:100%;object-fit:cover;" /></div>
+        <h3>Lightning Fast</h3>
+        <p>Sub-2s load times. We obsess over performance.</p>
+      </div>
+      <div class="card fade-in" style="text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;padding:0;overflow:hidden;"><img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?auto=format&fit=crop&w=400&q=80" style="width:100%;height:100%;object-fit:cover;" /></div>
+        <h3>Secure by Default</h3>
+        <p>HTTPS, input validation, and security best practices always.</p>
+      </div>
+      <div class="card fade-in" style="text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;padding:0;overflow:hidden;"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=400&q=80" style="width:100%;height:100%;object-fit:cover;" /></div>
+        <h3>Mobile First</h3>
+        <p>Every pixel tested across phones, tablets, and desktops.</p>
+      </div>
+      <div class="card fade-in" style="text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;padding:0;overflow:hidden;"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=80" style="width:100%;height:100%;object-fit:cover;" /></div>
+        <h3>Post-Launch Support</h3>
+        <p>We don't disappear after delivery. We're here long-term.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="section-inner" style="text-align:center;">
+    <h2 class="section-title">Not Sure Which Service You Need?</h2>
+    <p style="color:var(--text-secondary);max-width:480px;margin:0 auto 36px;">Book a free 30-minute consultation call and we'll figure out the best solution for your business together.</p>
+    <a href="contact.html" class="btn-primary">Book Free Consultation</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-brand" style="margin-bottom:0;">
+        <div class="logo-icon">RA</div>
+        RA Development
+      </div>
+      <p>Building the digital future — one project at a time.</p>
+      <div class="social-links">
+        <a href="#" class="social-link"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 1.9"/><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="services.html">Website Development</a>
+      <a href="services.html">Business Automation</a>
+      <a href="services.html">E-Commerce</a>
+      <a href="services.html">API Integrations</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Our Projects</a>
+      <a href="reviews.html">Client Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="mailto:hello@radevelopment.com">hello@radevelopment.com</a>
+      <a href="tel:+919999999999">+91 99999 99999</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 RA Development. All rights reserved.</p>
+    <p>Crafted with ❤️ for ambitious businesses.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
